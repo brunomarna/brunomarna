@@ -41,4 +41,3 @@ My name is Bruno Fanin Peres ,my friends call me "Marna". I'm originally from Br
     src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg" 
 />
 
-/*
